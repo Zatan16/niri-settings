@@ -1,0 +1,12 @@
+[[plugin]]
+id = "zayaan/niri-settings"
+name = "Niri Settings"
+version = "0.1.0"
+plugin_api = 43
+author = "zayaan"
+license = "MIT"
+deprecated = false
+icon = "settings"
+description = "Edit Niri input, layout, appearance, outputs, keybinds, rules, animations, environment and startup from a validated draft."
+dependencies = ["python3", "niri"]
+tags = ["niri", "panel", "bar", "system", "utility"]

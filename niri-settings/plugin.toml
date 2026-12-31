@@ -1,0 +1,56 @@
+id = "zayaan/niri-settings"
+name = "Niri Settings"
+version = "0.1.0"
+plugin_api = 43
+author = "zayaan"
+license = "MIT"
+icon = "settings"
+description = "Edit Niri input, layout, appearance, outputs, keybinds, rules, animations, environment and startup from a validated draft."
+dependencies = ["python3", "niri"]
+tags = ["niri", "panel", "bar", "system", "utility"]
+
+[[widget]]
+id = "settings"
+entry = "bar.luau"
+
+  [[widget.setting]]
+  key = "display"
+  type = "select"
+  label_key = "settings.display.label"
+  description_key = "settings.display.description"
+  default = "icon"
+  options = [
+    { value = "icon", label_key = "settings.display.options.icon" },
+    { value = "icon_text", label_key = "settings.display.options.icon_text" },
+    { value = "text", label_key = "settings.display.options.text" },
+  ]
+
+  [[widget.setting]]
+  key = "icon"
+  type = "select"
+  label_key = "settings.icon.label"
+  description_key = "settings.icon.description"
+  default = "adjustments-horizontal"
+  options = [
+    { value = "settings", label_key = "settings.icon.options.settings" },
+    { value = "settings-2", label_key = "settings.icon.options.settings-2" },
+    { value = "settings-cog", label_key = "settings.icon.options.settings-cog" },
+    { value = "adjustments-horizontal", label_key = "settings.icon.options.adjustments-horizontal" },
+    { value = "adjustments-cog", label_key = "settings.icon.options.adjustments-cog" },
+    { value = "tool", label_key = "settings.icon.options.tool" },
+    { value = "tools", label_key = "settings.icon.options.tools" },
+    { value = "layout-dashboard", label_key = "settings.icon.options.layout-dashboard" },
+    { value = "sliders-horizontal", label_key = "settings.icon.options.sliders-horizontal" },
+    { value = "keyboard", label_key = "settings.icon.options.keyboard" },
+  ]
+
+[[panel]]
+id = "main"
+entry = "panel.luau"
+width = 1060
+height = 800
+placement = "floating"
+position = "center"
+keyboard_focus = "exclusive"
+dismiss_on_outside_click = false
+capture_keys = ["ctrl+f", "ctrl+s", "alt+Left", "ctrl+z", "ctrl+y"]
