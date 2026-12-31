@@ -36,7 +36,7 @@ the single plugin in `niri-settings/`.
    For a local checkout, add its path instead:
 
    ```sh
-   noctalia msg plugins source add niri-settings path ~/Zayaan/niri-settings
+   noctalia msg plugins source add niri-settings path "$HOME/Zayaan/github repos/niri-settings"
    ```
 
 2. Enable the plugin:
